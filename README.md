@@ -25,6 +25,8 @@ Go client library with handy utilities for interfacing with [Qdrant](https://qdr
 
 ## 📥 Installation
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/vector-go&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/vector-go&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/vector-go&ref=main&action=deploy)
+
 ```bash
 go get -u github.com/hanzoai/vector-go
 ```
