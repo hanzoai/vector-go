@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/zap"
+	"lux.network/zap"
 	"google.golang.org/protobuf/encoding/protojson"
 	"google.golang.org/protobuf/proto"
 )
