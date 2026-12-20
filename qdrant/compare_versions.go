@@ -85,4 +85,3 @@ func IsCompatible(clientVersion, serverVersion string) bool {
 	diff := client.Minor - server.Minor
 	return diff <= 1 && diff >= -1
 }
-

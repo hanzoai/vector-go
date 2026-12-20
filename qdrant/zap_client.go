@@ -11,9 +11,9 @@ import (
 	"sync"
 	"time"
 
-	"lux.network/zap"
 	"google.golang.org/protobuf/encoding/protojson"
 	"google.golang.org/protobuf/proto"
+	"lux.network/zap"
 )
 
 const (
